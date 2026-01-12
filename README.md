@@ -1,0 +1,2 @@
+# denuncias
+ceo Richird  
